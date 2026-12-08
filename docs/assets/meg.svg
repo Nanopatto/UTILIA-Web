@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img">
+<defs><linearGradient id="body" x2="1" y2="1"><stop stop-color="#5e5d60"/><stop offset=".45" stop-color="#333336"/><stop offset="1" stop-color="#17181a"/></linearGradient></defs>
+<ellipse cx="200" cy="217" rx="77" ry="8" fill="#160e10" opacity=".09"/><path d="M177 56C163 21 128 17 113 61L85 136M223 56C239 21 274 17 290 61L316 136" fill="none" stroke="#b61730" stroke-width="4" stroke-linecap="round"/>
+<rect x="147" y="49" width="106" height="159" rx="16" fill="#a31832"/><rect x="153" y="53" width="94" height="150" rx="13" fill="url(#body)"/>
+<circle cx="177" cy="56" r="5" fill="#242426"/><circle cx="223" cy="56" r="5" fill="#242426"/>
+<rect x="167" y="73" width="66" height="42" rx="5" fill="#151919"/><rect x="171" y="77" width="58" height="33" rx="3" fill="#d9dbcf"/>
+<text x="200" y="99" font-family="monospace" font-size="13" text-anchor="middle" fill="#40453c">MΩ</text>
+<circle cx="200" cy="153" r="25" fill="#18191b" stroke="#535459" stroke-width="2"/><circle cx="200" cy="153" r="19" fill="#3b3b3e"/><path d="m192 164 15-22" stroke="#dad8d6" stroke-width="3" stroke-linecap="round"/>
+<circle cx="174" cy="126" r="3" fill="#a2a19e"/><circle cx="226" cy="126" r="3" fill="#a2a19e"/><rect x="183" y="188" width="34" height="4" rx="2" fill="#67676b"/>
+</svg>
