@@ -1,6 +1,6 @@
 'use strict';
 (() => {
- const whatsappNumber = ''; // E.164 sin el signo +. Añadir solo el número comercial autorizado.
+ const whatsappNumber = '50688661947'; // E.164 sin el signo +. Añadir solo el número comercial autorizado.
  const products = Object.freeze({
   UTi120Mobile:'Cámara termográfica Android',UT521:'Telurómetro',UT501A:'Megóhmetro',
   UTi721M:'Cámara termográfica Android',UTi120MS:'Cámara termográfica Lightning',UTi740MS:'Cámara termográfica de alta resolución'
