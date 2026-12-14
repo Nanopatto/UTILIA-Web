@@ -3,7 +3,8 @@
  const whatsappNumber = '50688661947'; // E.164 sin el signo +. Añadir solo el número comercial autorizado.
  const products = Object.freeze({
   UTi120Mobile:'Cámara termográfica Android',UT521:'Telurómetro',UT501A:'Megóhmetro',
-  UTi721M:'Cámara termográfica Android',UTi120MS:'Cámara termográfica Lightning',UTi740MS:'Cámara termográfica de alta resolución'
+  UTi721M:'Cámara termográfica Android',UTi120MS:'Cámara termográfica Lightning',UTi740MS:'Cámara termográfica de alta resolución',
+  LM576LD:'Nivel láser',UT216C:'Pinza amperimétrica'
  });
  const key='utilia-cart-v1', valid=code=>Object.hasOwn(products,code), cart={};
  try {const data=JSON.parse(localStorage.getItem(key)||'{}');for (const [code,amount] of Object.entries(data||{})) if(valid(code)&&Number.isInteger(amount)&&amount>0)cart[code]=Math.min(amount,99);} catch {}
