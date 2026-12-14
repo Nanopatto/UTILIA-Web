@@ -17,3 +17,9 @@
 .product-spec dl div{background:var(--soft);border:1px solid var(--edge);border-radius:.6rem;padding:.9rem}
 .product-spec dt{color:var(--mute);font-size:.78rem}.product-spec dd{margin:.2rem 0 0;font-weight:800}
 @media(max-width:680px){.product-grid{grid-template-columns:1fr}.product-media>a{min-height:0;aspect-ratio:4/3}.product{padding-bottom:2rem}.product-info .item-actions{margin:.8rem 0}.product-grid .product-info{grid-row:2}}
+/* Keep the photography consistent with the catalogue. */
+.product-media>a{border-radius:0;background:#f0efeb;padding:clamp(1rem,4vw,3.2rem);grid-template-rows:minmax(0,1fr)}
+.product-media img{mix-blend-mode:multiply;max-height:min(22rem,45vw)}
+.product-info>p:not(.eyebrow,.meta,.product-price){margin-top:.8rem}
+.product-spec dl div{border-radius:0;background:#f4f3ef}
+@media(max-width:680px){.product-media img{max-height:100%;height:100%}}

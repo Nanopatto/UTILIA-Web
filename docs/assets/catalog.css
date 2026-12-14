@@ -1,0 +1,65 @@
+/* Industrial catalogue: large type, warm-grey hero, graphite demonstration. */
+:root{--warm:#f0efeb;--graphite:#202124}
+.hero-shell{background:var(--warm);border-bottom:1px solid #e0ded8}
+.hero{min-height:0;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);padding:clamp(2.45rem,6vw,5.7rem) 0;gap:clamp(1.5rem,5vw,5rem)}
+.hero h1{font-size:clamp(3.75rem,8vw,7rem);letter-spacing:-.073em;line-height:.93;margin:.6rem 0 1rem}
+.hero .deck{max-width:35ch}
+.hero-spec{display:flex;flex-wrap:wrap;gap:.8rem 1.8rem;margin-top:1.35rem;padding-top:.85rem;border-top:1px solid #cbc8c0;width:fit-content}
+.hero-spec p{font-variant-numeric:tabular-nums;line-height:1.2}
+.hero-spec strong{display:block;font-size:clamp(.96rem,2vw,1.2rem)}
+.hero-spec span{display:block;color:var(--mute);font-size:.73rem;margin-top:.25rem}
+.hero .row{margin:1.15rem 0 0;align-items:center;gap:.65rem 1.15rem}
+.hero .primary{gap:.65rem}
+.demo-link{font-size:.86rem;font-weight:700;text-underline-offset:.24em;padding:.6rem 0}
+.hero-image{position:relative;width:100%;max-width:none}
+.hero-photo{display:grid;place-items:center;aspect-ratio:1.45;padding:9% 7%;border:1px solid #d8d5cd;background:#eae8e1}
+.hero-photo img{width:100%;max-height:330px;object-fit:contain;mix-blend-mode:multiply}
+.hero-image figcaption{display:flex;justify-content:space-between;gap:.45rem;text-align:left;margin-top:.6rem;font-size:.64rem;font-weight:700;letter-spacing:.095em}
+.catalog{padding:clamp(2.7rem,6vw,5.4rem) 0}
+.catalog-heading{display:flex;align-items:end;justify-content:space-between;gap:.7rem 1.2rem;flex-wrap:wrap}
+.catalog-heading h2{font-size:clamp(2rem,4.65vw,4.2rem)}
+.catalog-heading div>p:last-child:not(.eyebrow){color:var(--mute)}
+.cards{gap:clamp(.8rem,2.3vw,1.8rem);margin:1.4rem 0 2.5rem}
+.card{padding:0 0 .95rem;border:0;border-bottom:1px solid #d8d5cf;gap:.55rem;min-width:0}
+.card .card-photo{background:#f4f3ef;border:1px solid #e9e7e1;min-width:0;margin:0 0 .45rem;padding:1rem;height:clamp(145px,17vw,230px)}
+.card img,.lightning-photo img{mix-blend-mode:multiply;max-height:100%;object-fit:contain}
+.card .product-title{font-size:inherit}
+.card h3{font-size:clamp(1.26rem,2.3vw,1.86rem);overflow-wrap:anywhere}
+.card p{font-size:.86rem}
+.card p.card-price{color:var(--ink);font-size:1.18rem;font-weight:800;line-height:1.15;margin-top:auto;padding-top:.45rem;font-variant-numeric:tabular-nums}
+.card-price small{display:block;color:var(--mute);font-size:.69rem;font-weight:400;margin-top:.25rem}
+.card .card-price+a{margin-top:0}
+.compare-block{background:#faf9f6;border:1px solid #e5e2dc;padding:clamp(.7rem,3vw,2.1rem);margin:clamp(2.2rem,6vw,5rem) 0 1.4rem}
+.camera-compare{margin:1rem 0 0}
+.camera-compare th,.camera-compare td{border-width:0 0 1px;border-color:#e1dfd9}
+.camera-compare thead th,.camera-compare tbody th{background:#f2f0eb}
+.camera-compare .compare-price th,.camera-compare .compare-price td{background:#faedf0;color:#84152d}
+.lightning-product{display:grid;grid-template-columns:minmax(0,7rem) minmax(0,1fr);align-items:center;gap:.85rem;margin-top:1rem}
+.lightning-photo{display:grid;place-items:center;background:var(--warm);height:5rem;padding:.5rem}
+.lightning-product span{display:block;font-size:.85rem;color:var(--mute);margin:.28rem 0}
+.other-heading{margin-top:clamp(2.5rem,6vw,5rem)}
+.instrument-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.demo-intro{background:var(--graphite);color:#fff;padding:clamp(2.7rem,6vw,5.7rem) 0}
+.demo-intro-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,4rem)}
+.demo-intro .eyebrow{color:#f6aeb9}
+.demo-intro h2{font-size:clamp(2.3rem,5vw,4.7rem);margin:.5rem 0 .7rem}
+.demo-intro p:not(.eyebrow){color:#dedde0;max-width:33ch}
+.demo-intro .button{background:#fff;color:var(--ink);margin-top:1.15rem}
+.demo-intro figure{border:1px solid #525258;padding:.6rem}
+.demo-intro img{width:100%;height:auto}
+.demo-intro figcaption{color:#d4d1d5;margin-top:.35rem}
+@media(max-width:720px){
+.hero{grid-template-columns:1fr;gap:1.15rem}
+.hero-photo{aspect-ratio:1.85;max-height:280px;padding:5% 10%}
+.hero-photo img{max-height:clamp(105px,29vw,200px)}
+.cards,.instrument-cards{grid-template-columns:1fr}
+.card .card-photo{height:175px}
+.card-photo img{max-width:240px}
+.demo-intro-grid{grid-template-columns:1fr}
+}
+@media(max-width:390px){
+.compare-block{padding:.44rem}
+.camera-compare th,.camera-compare td{padding-inline:.2rem}
+}
+
+.no-break{white-space:nowrap}
