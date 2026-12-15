@@ -4,7 +4,8 @@
  const products = Object.freeze({
   UTi120Mobile:'Cámara termográfica Android',UT521:'Telurómetro',UT501A:'Megóhmetro',
   UTi721M:'Cámara termográfica Android',UTi120MS:'Cámara termográfica Lightning',UTi740MS:'Cámara termográfica de alta resolución',
-  LM576LD:'Nivel láser',UT216C:'Pinza amperimétrica'
+  LM576LD:'Nivel láser',UT216C:'Pinza amperimétrica',
+  UT25A:'Localizador de breakers',UT18E:'Probador bipolar de tensión',UT251A:'Pinza de corriente de fuga'
  });
  const key='utilia-cart-v1', valid=code=>Object.hasOwn(products,code), cart={};
  try {const data=JSON.parse(localStorage.getItem(key)||'{}');for (const [code,amount] of Object.entries(data||{})) if(valid(code)&&Number.isInteger(amount)&&amount>0)cart[code]=Math.min(amount,99);} catch {}

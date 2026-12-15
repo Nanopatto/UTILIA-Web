@@ -10,3 +10,6 @@ Material de catálogo publicado por UNI-T, incorporado a UTILIA a petición del 
 - [UT501A](https://meters.uni-trend.com/wp-content/uploads/2022/04/UT501A-1.jpg)
 - [LM576LD](https://meters.uni-trend.com/wp-content/uploads/2022/05/LM576LD-1.jpg)
 - [UT216C](https://meters.uni-trend.com/wp-content/uploads/2022/04/UT216C_1.jpg)
+- [UT25A](https://meters.uni-trend.com/wp-content/uploads/2022/06/UT25A-600x600.jpg)
+- [UT18E](https://meters.uni-trend.com/wp-content/uploads/2022/04/UT18E-1-600x600.jpg)
+- [UT251A](https://meters.uni-trend.com/wp-content/uploads/2022/04/UT251A-1-600x600.jpg)
